@@ -1,0 +1,4 @@
+.DS_Store
+
+# Large source PDF — exceeds GitHub's 100 MB limit; kept locally, rendered to lections/_pages*/
+lections/*.pdf
